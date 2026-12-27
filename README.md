@@ -50,12 +50,18 @@ To add a project, add it to `work` in `src/content.ts`, a stop to `STOPS_AT` in 
 
 `npm run art` redraws the face, leaves and clouds from the drawings in `art/`. The stills in `public/media` (`stop-*.webp` and `start-*.webp`) are pictures of the scene itself. Take new ones after a big change to the world.
 
+## Put it online
+
+Every push to `main` rebuilds the site and puts it on GitHub Pages, through `.github/workflows/deploy.yml`. In the repository's settings, **Pages > Build and deployment > Source** has to be **GitHub Actions**.
+
+With your own domain, change `SITE_URL` in that file, so link previews keep their picture.
+
 ## Good to know
 
 - Visitors who ask their device for less motion get still views with a soft fade in place of the walk.
 - Without WebGL 2 the page shows every stop as a picture beside its words.
 - The page lowers its own sharpness and detail when a device can't keep up.
-- Set `SITE_URL` when you build for a known address, so link previews find `share.jpg`: `SITE_URL=https://example.com/ npm run build`.
+- For another host, set `SITE_URL` when you build, so link previews find `share.jpg`: `SITE_URL=https://example.com/ npm run build`.
 
 ## Credits
 
