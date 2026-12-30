@@ -27,7 +27,7 @@ export const page = {
   created: '2026-12-27T18:30:00+05:30',
   updated: '2026-12-30T18:20:00+05:30',
   /** The code from Google Search Console's HTML tag: only the part inside content="...". Keep it here, or Google forgets that the site is yours. */
-  googleTag: '',
+  googleTag: '212PxBu-2soI-l37CAIH_3UNc-OGbACU2T27xd70pVM',
 }
 
 export const intro = {
