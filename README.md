@@ -1,5 +1,7 @@
 # Siddhesh Patle, portfolio
 
+**See it live: [shadcomp357.github.io/siddhesh-portfolio](https://shadcomp357.github.io/siddhesh-portfolio/)**
+
 One page, one road. As you scroll, an anime version of me walks from a lake in the valley to a phone box on the hilltop. On the way he stops at a workshop (skills), at a place for each project, and at my certificates and awards. The hilltop has my contact details.
 
 Built with React, TypeScript, Three.js and Vite. The result is a static site: plain files that any web host can serve.
@@ -29,7 +31,7 @@ Everything you read on the page is in `src/content.ts`.
 | Jobs and projects | `work` |
 | Certificates, awards, education | `credentials` |
 | Resume | Replace `public/Siddhesh_Patle_Resume.pdf` and keep its name |
-| Photo on the welcome card | Replace `public/media/photo.webp` |
+| Photo on the welcome card | Replace `public/media/siddhesh-patle.webp` |
 
 Page colours and text sizes are at the top of `src/styles.css`.
 
@@ -55,6 +57,13 @@ To add a project, add it to `work` in `src/content.ts`, a stop to `STOPS_AT` in 
 Every push to `main` rebuilds the site and puts it on GitHub Pages, through `.github/workflows/deploy.yml`. In the repository's settings, **Pages > Build and deployment > Source** has to be **GitHub Actions**.
 
 With your own domain, change `SITE_URL` in that file, so link previews keep their picture.
+
+## Search engines
+
+The build writes what search engines need from `src/content.ts`, through `src/search.ts`: the page's address, a profile with the name, role and links, and `sitemap.xml`. This happens only when `SITE_URL` is set, as it is in `deploy.yml`.
+
+- When you change the words, change `page.updated` in `src/content.ts` too.
+- `page.googleTag` holds the code that shows Google Search Console the site is mine. Leave it in.
 
 ## Good to know
 

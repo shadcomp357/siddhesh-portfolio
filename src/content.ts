@@ -13,10 +13,21 @@ export const links = {
   resume: './Siddhesh_Patle_Resume.pdf',
 }
 
+/** What search results, link previews and the browser tab say. See search.ts. */
 export const page = {
   title: 'Siddhesh Patle, ServiceNow Developer',
   description:
-    'CSA and CAD certified ServiceNow developer. Telecom Network Inventory, Order Management, CMDB and ITSM applications, from requirements to delivery.',
+    'Siddhesh Patle is a CSA and CAD certified ServiceNow developer at Prodapt, working on Telecom Network Inventory, Order Management, CMDB and ITSM.',
+  givenName: 'Siddhesh',
+  familyName: 'Patle',
+  jobTitle: 'ServiceNow Developer',
+  employer: 'Prodapt',
+  college: 'SRM Institute of Science and Technology',
+  /** When the page first went online, and when its words last changed. Change `updated` when you change the words. */
+  created: '2026-12-27T18:30:00+05:30',
+  updated: '2026-12-30T18:20:00+05:30',
+  /** The code from Google Search Console's HTML tag: only the part inside content="...". Keep it here, or Google forgets that the site is yours. */
+  googleTag: '',
 }
 
 export const intro = {
@@ -24,7 +35,7 @@ export const intro = {
   name: 'Siddhesh Patle',
   role: 'ServiceNow Developer, CSA and CAD certified',
   text: 'I build enterprise ServiceNow applications across Telecom Network Inventory, Order Management, CMDB and ITSM. I take features from requirements and design through to testing and delivery, and I use Claude Code to build and test faster.',
-  photo: { src: './media/photo.webp', alt: 'Portrait of Siddhesh Patle' },
+  photo: { src: './media/siddhesh-patle.webp', alt: 'Portrait of Siddhesh Patle' },
   start: 'Start walking',
 }
 /** On the button that leads from one stop to the next. */
